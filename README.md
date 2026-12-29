@@ -8,6 +8,12 @@ Software-Updates für Windows x64 über WinGet. Wähle im Setup, ob der Agent im
 
 Lade die passende Setup-EXE unter **Assets** herunter. Die von GitHub automatisch erzeugten Quellcodearchive enthalten lediglich diese Dokumentation und das Logo. Die .sig-Dateien nutzt der integrierte Updater. Die Installer haben noch keine Windows-Herausgebersignatur.
 
+## Neu in 5.0.12
+
+- Einstellungen → Benachrichtigungen → Guard-Erinnerungen → „Im nächsten Jahrtausend“ schaltet Guard-Flyouts dauerhaft stumm. Bewertungen und normale Update-Hinweise bleiben erhalten.
+- Die violette BETA zeigt vier fiktive Programme zusammen mit echten Updates. Die mit TEST markierten Beispiele sind nicht installierbar und lassen sich für die Sitzung ausblenden.
+- Beim manuellen Download die Datei mit Versionsnummer wählen. Die zusätzlichen Downloads ohne Versionsnummer sind identische Kopien für ältere Updater.
+
 ## Reparatur in 5.0.11
 
 Fehlt beim Selbstupdate aus 5.0.9 oder 5.0.10 die Datei Restart.exe, bitte den Update Manager über „Beenden“ vollständig schließen und das passende Setup ab 5.0.11 einmal manuell über die bestehende Installation installieren. Die bisherige Agent-Auswahl wird vorbelegt. Keine Deinstallation erforderlich.
