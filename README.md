@@ -8,7 +8,15 @@ Software-Updates für Windows x64 über WinGet. Wähle im Setup, ob der Agent im
 
 Lade die passende Setup-EXE unter **Assets** herunter. Die von GitHub automatisch erzeugten Quellcodearchive enthalten lediglich diese Dokumentation und das Logo. Die .sig-Dateien nutzt der integrierte Updater. Die Installer haben noch keine Windows-Herausgebersignatur.
 
-## Was ist neu in 5.0.9?
+## Was ist neu in 5.0.10?
+
+- Unter Einstellungen → Agent findest du Autostart, Start im Tray und das Prüfintervall. Darstellung und Fensterposition lassen sich speichern.
+- Unter Benachrichtigungen legst du fest, ob Desktop-Hinweise erscheinen und wie oft Guard erinnert.
+- Unter Updates kannst du die Suche beim Start und die tägliche Prüfung des Update Managers einstellen. Die Installation benötigt deine Bestätigung.
+- Der lokale Updateverlauf zeigt bis zu 500 Installationsversuche der letzten 90 Tage. Du kannst ihn exportieren, löschen oder die Aufzeichnung deaktivieren.
+- BETA verwendet für echte Programme und Beispiele die gleichen Zeilenabstände und dieselbe Versionsdarstellung. Nur echte Programme sind auswählbar.
+
+## Seit 5.0.9
 
 - Betriebsmodus neben dem Programmnamen, Einstellungen und Info mit Symbolen.
 - Unter Einstellungen findest du Darstellung, Windows-Build, Architektur, WinGet-Version und Agent-Status.
