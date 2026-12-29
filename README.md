@@ -8,6 +8,10 @@ Software-Updates für Windows x64 über WinGet. Wähle im Setup, ob der Agent im
 
 Lade die passende Setup-EXE unter **Assets** herunter. Die von GitHub automatisch erzeugten Quellcodearchive enthalten lediglich diese Dokumentation und das Logo. Die .sig-Dateien nutzt der integrierte Updater. Die Installer haben noch keine Windows-Herausgebersignatur.
 
+## Reparatur in 5.0.11
+
+Fehlt beim Selbstupdate aus 5.0.9 oder 5.0.10 die Datei Restart.exe, bitte den Update Manager über „Beenden“ vollständig schließen und das passende Setup ab 5.0.11 einmal manuell über die bestehende Installation installieren. Die bisherige Agent-Auswahl wird vorbelegt. Keine Deinstallation erforderlich.
+
 ## Was ist neu in 5.0.10?
 
 - Unter Einstellungen → Agent findest du Autostart, Start im Tray und das Prüfintervall. Darstellung und Fensterposition lassen sich speichern.
