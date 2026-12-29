@@ -8,6 +8,12 @@ Software-Updates für Windows x64 über WinGet. Wähle im Setup, ob der Agent im
 
 Lade die passende Setup-EXE unter **Assets** herunter. Die von GitHub automatisch erzeugten Quellcodearchive enthalten lediglich diese Dokumentation und das Logo. Die .sig-Dateien nutzt der integrierte Updater. Die Installer haben noch keine Windows-Herausgebersignatur.
 
+## Neu in 5.0.13
+
+Beide Varianten zeigen Programme, Versionswechsel und Sicherheitsbewertungen im gleichen kompakten Layout. Die stabile Ausgabe enthält ausschließlich echte Programmdaten.
+
+Die BETA erkennst du am violetten Kopfbereich, dem BETA-Badge neben dem Namen und den violetten Dialogüberschriften. Unter Windows 11 ist die aktive Titelleiste ebenfalls violett.
+
 ## Neu in 5.0.12
 
 - Einstellungen → Benachrichtigungen → Guard-Erinnerungen → „Im nächsten Jahrtausend“ schaltet Guard-Flyouts dauerhaft stumm. Bewertungen und normale Update-Hinweise bleiben erhalten.
