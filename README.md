@@ -10,7 +10,13 @@ Lade die passende Setup-EXE unter **Assets** herunter. Die von GitHub automatisc
 
 ## Versionsübersicht
 
-Öffentlich verfügbar sind [5.0.15 Stable](https://github.com/derkojac/UpdateManager/releases/tag/v5.0.15) und [5.0.15 BETA](https://github.com/derkojac/UpdateManager/releases/tag/v5.0.15-beta). Interne Testversionen werden weder als öffentlicher Download noch über die integrierte Updatefunktion angeboten.
+Öffentlich verfügbar sind [5.0.19 Stable](https://github.com/derkojac/UpdateManager/releases/tag/v5.0.19) und [5.0.15 BETA](https://github.com/derkojac/UpdateManager/releases/tag/v5.0.15-beta). Interne Testversionen werden weder als öffentlicher Download noch über die integrierte Updatefunktion angeboten.
+
+## Neu in 5.0.19 · Stabile Version
+
+Du kannst direkt von 5.0.15 aktualisieren. Der Guard unterscheidet reguläre Ausgaben und ausgewählte ESR-Reihen von Firefox und Thunderbird. Wenn du mit der Maus über **Nicht bewertet** fährst, siehst du den Grund.
+
+Unter **Guard-Meldungen → CVEs & Quellen** kannst du für einen Mozilla-Hinweis eine Sicherheitslücke auswählen. Über **Quellen abgleichen** siehst du die Angaben von CVE.org, NVD und CISA KEV. Jede Karte enthält das Ergebnis und den passenden Link. Die Prüfung ist optional und installiert keine Updates. Die folgenden internen Teststände dokumentieren den Weg zur stabilen Ausgabe.
 
 ### 5.0.19 BETA · Interner Test
 
