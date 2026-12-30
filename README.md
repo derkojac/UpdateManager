@@ -12,6 +12,10 @@ Lade die passende Setup-EXE unter **Assets** herunter. Die von GitHub automatisc
 
 Öffentlich verfügbar sind [5.0.15 Stable](https://github.com/derkojac/UpdateManager/releases/tag/v5.0.15) und [5.0.15 BETA](https://github.com/derkojac/UpdateManager/releases/tag/v5.0.15-beta). Interne Testversionen werden weder als öffentlicher Download noch über die integrierte Updatefunktion angeboten.
 
+### 5.0.19 BETA · Interner Test
+
+Im Quellenvergleich hat jeder Dienst eine eigene Karte. Überschrift, Ergebnis und der zugehörige Link „Quelle öffnen“ stehen zusammen. So lässt sich direkt erkennen, wer die Versionsgrenze bestätigt, den Schweregrad bewertet oder eine bekannte Ausnutzung meldet.
+
 ### 5.0.18 BETA · Interner Test
 
 Über **Guard-Meldungen → CVEs & Quellen** kannst du einzelne Sicherheitslücken nachschlagen. Der Guard zeigt die Korrekturversion von Mozilla und vergleicht auf Wunsch die Angaben mit CVE.org, der NVD und dem KEV-Katalog der US-Behörde CISA. So siehst du, wie schwerwiegend eine Lücke ist und ob sie bereits nachweislich ausgenutzt wurde.
