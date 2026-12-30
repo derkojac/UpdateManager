@@ -8,6 +8,34 @@ Software-Updates für Windows x64 über WinGet. Wähle im Setup, ob der Agent im
 
 Lade die passende Setup-EXE unter **Assets** herunter. Die von GitHub automatisch erzeugten Quellcodearchive enthalten lediglich diese Dokumentation und das Logo. Die .sig-Dateien nutzt der integrierte Updater. Die Installer haben noch keine Windows-Herausgebersignatur.
 
+## Versionsübersicht
+
+Öffentlich verfügbar sind [5.0.15 Stable](https://github.com/derkojac/UpdateManager/releases/tag/v5.0.15) und [5.0.15 BETA](https://github.com/derkojac/UpdateManager/releases/tag/v5.0.15-beta). Interne Testversionen werden weder als öffentlicher Download noch über die integrierte Updatefunktion angeboten.
+
+### 5.0.18 BETA · Interner Test
+
+Über **Guard-Meldungen → CVEs & Quellen** kannst du einzelne Sicherheitslücken nachschlagen. Der Guard zeigt die Korrekturversion von Mozilla und vergleicht auf Wunsch die Angaben mit CVE.org, der NVD und dem KEV-Katalog der US-Behörde CISA. So siehst du, wie schwerwiegend eine Lücke ist und ob sie bereits nachweislich ausgenutzt wurde.
+
+Quellenlinks, Datenstände und Hinweise auf fehlende oder widersprüchliche Angaben helfen bei der Einordnung. Für den Abgleich erhalten CVE.org und NVD die ausgewählte CVE-Kennung. Deine Programmliste und installierten Versionsnummern bleiben auf deinem Rechner.
+
+### 5.0.17 BETA · Interner Test
+
+Das Guard-Testfenster ist breiter. Zwischen den Versionsnummern, den Bewertungen und dem Scrollbalken bleibt mehr Platz.
+
+### 5.0.16 BETA · Interner Test
+
+Der Guard unterscheidet bei Firefox und Thunderbird zwischen der regulären Ausgabe und ausgewählten ESR-Langzeitversionen. Bei unklarer Zuordnung erklärt ein Hinweis beim Überfahren von **Nicht bewertet** den Grund. Der Guard-Test umfasst jetzt zwölf Beispiele.
+
+## Neu in 5.0.15 · Stable und BETA
+
+- Du kannst direkt von 5.0.13 auf 5.0.15 aktualisieren.
+- Ab 5.0.15 prüft der Update Manager bei künftigen Selbstupdates die Signatur vor dem Schließen. Beschädigte Pakete und Pakete für den falschen Kanal oder Installationsmodus werden abgewiesen.
+- Bei gesperrten Dateien versucht das Setup, den vorherigen Stand wiederherzustellen. Wenn du die Administratorfreigabe ablehnst, erklärt eine Meldung, wie du die bisherige Version wieder öffnest.
+
+### 5.0.14 · Interner Test
+
+Die Änderungen am Selbstupdate wurden für beide Ausgaben getestet und mit 5.0.15 veröffentlicht.
+
 ## Neu in 5.0.13
 
 Beide Varianten zeigen Programme, Versionswechsel und Sicherheitsbewertungen im gleichen kompakten Layout. Die stabile Ausgabe enthält ausschließlich echte Programmdaten.
